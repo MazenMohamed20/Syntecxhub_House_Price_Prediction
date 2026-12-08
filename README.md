@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/12-repo-house-price.png" alt="house-price" width="100%">
+</p>
+
 # House Price Prediction
 
 Predict house sale prices with a linear regression on 12 hand-picked features from the Kaggle House Prices dataset.
@@ -62,3 +66,4 @@ python predict.py   # price one example house
 ## Author
 
 Mazen Mohamed Fayez, [@MazenMohamed20](https://github.com/MazenMohamed20)
+
