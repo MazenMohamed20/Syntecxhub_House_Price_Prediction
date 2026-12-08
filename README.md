@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/12-repo-house-price.png" alt="house-price" width="100%">
+  <img src="https://raw.githubusercontent.com/MazenMohamed20/MazenMohamed20/main/assets/29-repo-house-price.png" alt="house-price" width="100%">
 </p>
 
 # House Price Prediction
@@ -66,4 +66,5 @@ python predict.py   # price one example house
 ## Author
 
 Mazen Mohamed Fayez, [@MazenMohamed20](https://github.com/MazenMohamed20)
+
 
